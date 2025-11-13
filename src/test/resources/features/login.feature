@@ -1,3 +1,4 @@
+@smoketest
 Feature: Login and E2E Test
 
   Scenario: E2E Test
