@@ -1,12 +1,11 @@
 # SauceDemo Task — BDD Framework with Cucumber
 
-A comprehensive test automation framework built with Java, Cucumber BDD, and Selenium WebDriver, implementing the Page Object Model design pattern.
+A structured test automation framework built with Java, Cucumber BDD, and Selenium WebDriver, implementing the Page Object Model design pattern.
 
 ## 👤 Author
 
 **Janine Daniels**  
 Test Automation Engineer  
-[janine.daniels@hotmail.com](mailto:janine.daniels@hotmail.com)
 
 ## 🚀 Getting Started
 
